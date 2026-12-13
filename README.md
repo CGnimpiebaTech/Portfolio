@@ -67,6 +67,11 @@ Thanks for stopping by – I hope you enjoy exploring my work!
 
 This portfolio showcases projects I developed during my studies and professional experience. These projects represent skills and knowledge gained through data analysis, programming, business informatics, and web development.
 
+### Featured Project
+
+- **OFacT**:
+  Explore the [OFacT project page](ofact.md) for an overview of digital twins and the project context from the course.
+
 1. **Data Warehousing and Business Intelligence**:  
    Demonstrates my skills in **database design**, **ETL processes**, and **data visualization** using tools like **PostgreSQL**, **Apache Hop**, and **Metabase**.  
 
