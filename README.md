@@ -1,36 +1,52 @@
-# College Student
+# Computational Engineering & Business Informatics
 
 ## Education
-  **Business IT (B.Sc.)**  
-  University of Applied Sciences Fulda (Expected: 09/2025)  
+  **M.Sc. Computational Engineering**
+  University of Bielefeld (Since 03/2026)
+
+  **B.Sc. Business Informatics**
+  University of Applied Sciences Fulda (10/2022–02/2026)
+
+  **Electrical Engineering Studies**
+  University of Erlangen-Nürnberg (10/2020–09/2022; no degree)
 
 ## Work Experience
+  **IT/MES Intern and Bachelor's Thesis** @ Alcon / CIBA Vision
+  03/2025–01/2026
+
   **Mathematics Tutor** @ Hochschule Fulda  
-  Supporting students in Mathematics I and II with problem-solving guidance.
+  10/2023–02/2025
 
   **Student Assistant** @ Applied Computer Science Department, Hochschule Fulda  
-  Collaborated on departmental projects and initiatives.
+  01/2023–10/2025
 
   **Werkstudentin IT-Consulting** @ Instikom  
-  Managed data analysis, Excel-based reporting, and internet research for consulting projects.
+  06/2023–09/2023
 
   **Werkstudentin Web Development** @ Web-devinition.de  
-  Developed and maintained WordPress and PHP-based websites.
+  04/2024–09/2024
 
 
 ## Technical Skills
 
   **Programming Languages & Web Development**:  
-  Java, Python, HTML, CSS, PHP, JavaScript, GitLab  
+  Java, Python, HTML, CSS, PHP, JavaScript
 
   **Data Tools & Business Intelligence**:  
-  SQL, Apache Hop (ETL), DBeaver, BI Tools: Metabase  
+  SQL, DBeaver, SSMS, Apache Hop, Orange, IBM SPSS Modeler, Power BI, Report Builder, Metabase
 
   **ERP & Business Systems**:  
-  SAP S/4HANA, SAP Signavio, SAP Fiori  
+  SAP S/4HANA, SAP Signavio, SAP Fiori, Werum PAS-X
 
   **EDV Tools**:  
-  Microsoft Office (Excel, Word, PowerPoint), LaTeX Editor, WordPress  
+  Microsoft Office, LaTeX, WordPress
+
+  **Version Control & CI/CD**:
+  GitLab, GitHub CI/CD
+
+## Languages
+
+  German, English, French
  
 
 
@@ -39,9 +55,9 @@
 
 Hi there!
 
-If you’re here, it probably means you’re curious about the projects I worked on during my university years.
-I’m Cristelle, currently completing my Bachelor’s degree in Business IT at the University of Applied Sciences Fulda.
-This is my first portfolio, and I hope the projects I’ve worked on over the past three years give you a good idea of what I’m capable of.
+If you’re here, it probably means you’re curious about the projects I have worked on during my studies.
+I’m Cristelle, currently pursuing an M.Sc. in Computational Engineering at the University of Bielefeld and holding a B.Sc. in Business Informatics from the University of Applied Sciences Fulda.
+This portfolio brings together projects across business informatics, data analysis, programming, and web development.
 
 Thanks for stopping by – I hope you enjoy exploring my work!
 
@@ -49,7 +65,7 @@ Thanks for stopping by – I hope you enjoy exploring my work!
 
 ## About this Portfolio
 
-This portfolio showcases the projects I have developed during my time as a Bachelor student. These projects represent the skills and knowledge I've gained in classes that inspired me, such as data analysis, programming, and business informatics.
+This portfolio showcases projects I developed during my studies and professional experience. These projects represent skills and knowledge gained through data analysis, programming, business informatics, and web development.
 
 1. **Data Warehousing and Business Intelligence**:  
    Demonstrates my skills in **database design**, **ETL processes**, and **data visualization** using tools like **PostgreSQL**, **Apache Hop**, and **Metabase**.  
